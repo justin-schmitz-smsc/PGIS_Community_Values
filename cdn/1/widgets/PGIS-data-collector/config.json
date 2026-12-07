@@ -1,0 +1,4 @@
+{
+  "options": ["Option A", "Option B", "Option C"],
+  "targetField": "SelectedOptions"
+}
