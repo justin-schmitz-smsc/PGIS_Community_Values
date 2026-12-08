@@ -1,0 +1,10 @@
+{
+  "name": "PGIS-data-collector",
+  "type": "widget",
+  "version": "1.0.0",
+  "exbVersion": "1.14.0",
+  "dependency": [
+    "jimu-arcgis"
+  ],
+  "properties": {}
+}
